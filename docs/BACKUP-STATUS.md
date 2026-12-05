@@ -1,9 +1,9 @@
 # Supabase Backup Status
 
 - Result: **SUCCESS**
-- Commit: `2bbeaffba5655463ca156babee2395898156c55b`
-- Run: `47357448370`
-- Checked at UTC: `2026-12-04T14:51:35Z`
+- Commit: `0500033e2345a969d7bec32426155bb2a4f44ef1`
+- Run: `47536915362`
+- Checked at UTC: `2026-12-05T15:39:36Z`
 - Data export exit: `0`
 - Storage export exit: `0`
 - Schema copy exit: `0`
