@@ -1,9 +1,9 @@
 # Supabase Backup Status
 
 - Result: **SUCCESS**
-- Commit: `18596f6a70b0da098486b06ea751f290f19b8e44`
-- Run: `47667974036`
-- Checked at UTC: `2026-12-06T15:41:56Z`
+- Commit: `2facd56631e818daab14202a7ae5ede2a0a6c5e7`
+- Run: `47899459410`
+- Checked at UTC: `2026-12-07T19:16:44Z`
 - Data export exit: `0`
 - Storage export exit: `0`
 - Schema copy exit: `0`
@@ -13,7 +13,7 @@
 [data]
 property_photos: 101 row(s)
 property_price_history: 1 row(s)
-property_status_history: 2 row(s)
+property_status_history: 3 row(s)
 property_types: 17 row(s)
 property_visit_appointments: 0 row(s)
 site_settings: 1 row(s)
