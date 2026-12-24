@@ -1,9 +1,9 @@
 # Supabase Backup Status
 
 - Result: **SUCCESS**
-- Commit: `68beab025cd0f598db28002cadd8e77eb128442e`
-- Run: `51346775958`
-- Checked at UTC: `2026-12-23T13:47:22Z`
+- Commit: `e3acf4f7a661aa3690834f50a6bb5257040a91be`
+- Run: `51597930082`
+- Checked at UTC: `2026-12-24T13:53:34Z`
 - Data export exit: `0`
 - Storage export exit: `0`
 - Schema copy exit: `0`
@@ -11,7 +11,7 @@
 ## Diagnostic tail
 ```text
 [data]
-property_photos: 101 row(s)
+property_photos: 129 row(s)
 property_price_history: 1 row(s)
 property_status_history: 3 row(s)
 property_types: 17 row(s)
@@ -24,6 +24,6 @@ user_device_sessions: 25 row(s)
 user_roles: 1 row(s)
 Exported 104/106 PostgREST table(s)/view(s).
 [storage]
-Backed up 193 Storage object(s).
+Backed up 249 Storage object(s).
 [schema]
 ```
